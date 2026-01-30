@@ -1,0 +1,3 @@
+Based on this lab, using branches a good way to collaborate with other engineers because it allows us to diverge 
+from the main line of development to work on features independently. Also, merging integrates those changes back 
+safely after they are complete. 
